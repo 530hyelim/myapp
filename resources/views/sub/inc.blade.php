@@ -1,0 +1,1 @@
+<p>sub 폴더 내의 inc.blade.php 에서 불러온 내용..</p>
