@@ -1,4 +1,6 @@
 <?php
+# 3. composer dump-autoload                     => 클래스맵에 생성된 클래스 추가
+# vendor > composer > autoload_classmap.php
 
 namespace Database\Seeders;
 
@@ -17,9 +19,14 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+        // User::factory()->create([
+        //     'name' => 'Test User',
+        //     'email' => 'test@example.com',
+        // ]);
+
+        # 2.
+        $this->call([
+            PostTableSeeder::class,
         ]);
     }
 }

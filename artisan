@@ -16,3 +16,10 @@ $app = require_once __DIR__.'/bootstrap/app.php';
 $status = $app->handleCommand(new ArgvInput);
 
 exit($status);
+
+# composer create-project [package] [destination path] [--flags]
+# composer create-project laravel/laravel ProjectName
+
+# 1. 모델 생성
+# 2. 마이그레이션
+# 3. 시딩 (Faker 사용) 

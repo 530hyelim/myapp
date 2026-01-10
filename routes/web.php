@@ -49,3 +49,11 @@ Route::get('session/store', [SessionController::class, 'storeSessionData'])->nam
 Route::get('session/delete', [SessionController::class, 'deleteSessionData'])->name('session.delete');
 
 Route::get('post', [PostController::class, 'getAllPost'])->name('post.getallpost');
+Route::get('add-post', [PostController::class, 'addPost'])->name('post.addpost');
+Route::post('add-submit', [PostController::class, 'addPostSubmit'])->name('post.addsubmit');
+Route::get('post/{id}', [PostController::class, 'getPostById'])->name('post.getpostbyid');
+Route::get('edit-post/{id}', [PostController::class, 'editPost'])->name('post.edit'); // 수정 form
+Route::post('update-post', [PostController::class, 'updatePost'])->name('post.update'); // 수정 처리
+Route::get('delete-post/{id}', [PostController::class, 'deletePost'])->name('post.delete');
+Route::get('inner-join', [PostController::class, 'innerJoinClause'])->name('post.innerjoin');
+Route::get('all-posts', [PostController::class, 'getAllPostsUsingModel']);
